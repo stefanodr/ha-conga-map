@@ -1,0 +1,12 @@
+{
+  "domain": "conga_map",
+  "name": "Conga Map",
+  "codeowners": ["@stefanodr"],
+  "config_flow": true,
+  "documentation": "https://github.com/stefanodr/ha-conga-map",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/stefanodr/ha-conga-map/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

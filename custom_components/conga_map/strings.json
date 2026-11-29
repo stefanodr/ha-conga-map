@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conga Map",
+        "description": "Enter the data of your Tuya Cloud project. Only read requests are made.",
+        "data": {
+          "access_id": "Access ID / Client ID",
+          "access_secret": "Access Secret / Client Secret",
+          "device_id": "Device ID",
+          "region": "Data center"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update credentials",
+        "data": {
+          "access_id": "Access ID / Client ID",
+          "access_secret": "Access Secret / Client Secret"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong Access ID, Access Secret or data center.",
+      "expired": "The IoT Core subscription has expired. Extend it on the Tuya platform.",
+      "no_permission": "Permission denied. Check the linked app account and the Service API list.",
+      "cannot_connect": "Cannot read the map from Tuya. Check data center and connection.",
+      "no_map": "No saved map found for this device."
+    },
+    "abort": {
+      "already_configured": "Device already configured",
+      "reauth_successful": "Credentials updated"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Map options",
+        "description": "Leave a room empty to keep the name stored in the map.",
+        "data": {
+          "show_path": "Show cleaning path"
+        }
+      }
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "eu": "Central Europe",
+        "eu_west": "Western Europe",
+        "us": "Western America",
+        "us_east": "Eastern America",
+        "cn": "China",
+        "in": "India"
+      }
+    }
+  }
+}
